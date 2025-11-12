@@ -1,0 +1,44 @@
+[
+  {
+    "model": "auth.user",
+    "pk": 1001,
+    "fields": {
+      "username": "meghan",
+      "first_name": "Meghan",
+      "last_name": "Law",
+      "email": "meghan@example.com",
+      "password": "pbkdf2_sha256$260000$fake$fakehash"
+    }
+  },
+  {
+    "model": "core.lawyerprofile",
+    "pk": 2001,
+    "fields": {
+      "user": 1001,
+      "specialty": "Family law",
+      "years_practice": 8,
+      "is_fake": true
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 1002,
+    "fields": {
+      "username": "omar",
+      "first_name": "Omar",
+      "last_name": "Haddad",
+      "email": "omar@example.com",
+      "password": "pbkdf2_sha256$260000$fake2$fakehash2"
+    }
+  },
+  {
+    "model": "core.lawyerprofile",
+    "pk": 2002,
+    "fields": {
+      "user": 1002,
+      "specialty": "Criminal law",
+      "years_practice": 12,
+      "is_fake": true
+    }
+  }
+]

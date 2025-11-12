@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block content %}
+  <section class="hero">
+    <h2>Find a lawyer quickly</h2>
+    <p>Public questions | Private consults</p>
+  </section>
+  <section class="lawyers">
+    <h3>Available lawyers</h3>
+    <div class="list">
+      {% for l in lawyers %}
+        <div class="card">
+          <strong>{{ l.name }}</strong>
+          <div class="meta">{{ l.specialty }} · {{ l.years }} years</div>
+        </div>
+      {% endfor %}
+    </div>
+  </section>
+{% endblock %}

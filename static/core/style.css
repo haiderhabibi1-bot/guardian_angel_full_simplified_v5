@@ -1,0 +1,8 @@
+body.dark { background: #0b0f17; color:#e6eef8; font-family: sans-serif; margin:0; }
+.site-header { display:flex; justify-content:space-between; align-items:center; padding:16px; background:#07101a; }
+.logo { display:flex; align-items:center; gap:10px; }
+.logo img{height:44px;width:44px;border-radius:6px;background:white;padding:4px;}
+nav a{ color:#9fd3ff; margin-right:12px; }
+main{padding:20px; max-width:980px;margin:0 auto;}
+.card{background:#081923;padding:12px;border-radius:8px;margin-bottom:10px;}
+button{background:#0ea5e9;color:#042028;padding:8px 12px;border-radius:6px;border:none;cursor:pointer;}
